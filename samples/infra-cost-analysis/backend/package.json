@@ -1,0 +1,31 @@
+{
+  "name": "@infra-cost-analysis/backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "seed": "tsx src/seed.ts",
+    "test": "vitest run",
+    "test:integration": "vitest run test/integration.test.ts"
+  },
+  "dependencies": {
+    "@apollo/server": "^4.11",
+    "@as-integrations/express5": "^1.1",
+    "express": "^5.1",
+    "cors": "^2.8",
+    "graphql": "^16.9",
+    "graphql-tag": "^2.12",
+    "@clickhouse/client": "^1.17",
+    "uuid": "^11.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7",
+    "tsx": "^4.19",
+    "@types/express": "^5.0",
+    "@types/cors": "^2.8",
+    "@types/uuid": "^10.0",
+    "vitest": "^3.0"
+  }
+}
